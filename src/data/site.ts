@@ -109,7 +109,7 @@ export const projects: Project[] = [
 
 export const highlights = [
   { value: "90%", text: "faster load on a data quality dashboard at Accenture" },
-  { value: "100+", text: "unmaintained applications handed over in one year at Astra" },
+  { value: "100+", text: "unmaintained applications my team handed over in one year at Astra" },
   { value: "9", text: "people led on TouchBiz Web, six developers and three QA" },
 ];
 
@@ -157,8 +157,8 @@ export const impact: Impact[] = [
   {
     benefit: "Old software gets an owner again",
     company: "Astra International",
-    change: "Applications nobody maintained were investigated, fixed and handed over, so problems had somewhere to go.",
-    proof: "More than 100 handovers in one year, listed on my LinkedIn.",
+    change: "My team took on applications nobody maintained, fixed them and handed them over, so problems had somewhere to go.",
+    proof: "More than 100 handovers in one year as a team, listed on my LinkedIn.",
     link: { label: "LinkedIn profile", href: "https://www.linkedin.com/in/alandtiwa" },
   },
 ];
@@ -204,7 +204,7 @@ export const experience = [
     period: "Mar 2018 to Mar 2020",
     title: "Developer",
     company: "Astra International, Jakarta",
-    text: "Took on applications nobody maintained: found the faults, fixed them and prepared each one for handover.",
+    text: "Worked in a team that took on applications nobody maintained: found the faults, fixed them and prepared them for handover.",
   },
 ];
 
