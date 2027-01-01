@@ -1,77 +1,53 @@
-# Code Story Board - Personal Portfolio Website
+# Personal portfolio
 
-A modern, responsive personal portfolio website built with React and TypeScript, showcasing professional experience, skills, and achievements.
+Portfolio site for Aland Samuel Tiwa, senior fullstack developer in Jakarta. Each project is a row with the problem and what was done about it. Click a row to see the UI, a short summary and the links.
 
-![Preview](src/assets/touchbiz-preview.png)
+React renders the pages to static HTML at build time. The browser gets HTML and inlined CSS, no JavaScript.
 
-## Features
+## Stack
 
-- **Modern UI/UX**: Built with React.js and styled using Tailwind CSS and shadcn-ui components
-- **Responsive Design**: Fully responsive across all devices
-- **Interactive Sections**:
-  - Hero section with personal introduction and key technologies
-  - Detailed professional experience timeline
-  - Comprehensive skills breakdown by category
-  - Portfolio showcase
-- **Performance Optimized**: Built with Vite for faster development and production builds
-- **Type-Safe**: Written in TypeScript for better code quality and developer experience
+- Vite
+- React (build-time only)
+- TypeScript
+- Tailwind CSS
 
-## Tech Stack
+## Run
 
-- **Frontend Framework**: React.js
-- **Language**: TypeScript
-- **Build Tool**: Vite
-- **Styling**: 
-  - Tailwind CSS for utility-first styling
-  - shadcn-ui for pre-built components
-- **Icons**: Lucide React
-
-## Getting Started
-
-1. **Clone the repository**
-   ```sh
-   git clone https://github.com/alandsamuel/code-story-board.git
-   cd code-story-board
-   ```
-
-2. **Install dependencies**
-   ```sh
-   npm install
-   # or
-   bun install
-   ```
-
-3. **Start development server**
-   ```sh
-   npm run dev
-   # or
-   bun run dev
-   ```
-
-4. Open [http://localhost:5173](http://localhost:5173) in your browser
-
-## Project Structure
-
-```
-src/
-├── components/     # React components
-│   ├── Experience.tsx   # Professional experience section
-│   ├── Hero.tsx        # Landing section
-│   ├── Portfolio.tsx   # Project showcase
-│   ├── Skills.tsx      # Skills section
-│   └── ui/            # UI components from shadcn
-├── hooks/          # Custom React hooks
-├── lib/           # Utility functions
-└── pages/         # Page components
+```sh
+npm install
+npm run dev
 ```
 
-## Customization
+The dev server listens on [http://localhost:8080](http://localhost:8080).
 
-You can customize the content by modifying the following files:
-- `src/components/Hero.tsx` - Update personal information
-- `src/components/Experience.tsx` - Modify work experience
-- `src/components/Skills.tsx` - Update skills and technologies
-- `src/components/Portfolio.tsx` - Add or modify portfolio projects
+## Build
+
+```sh
+npm run build
+npm run preview
+```
+
+`npm run build` writes the static site to `dist/`. `npm test` builds the site and checks the HTML it produced. Other checks: `npm run typecheck`, `npm run lint`.
+
+## Content
+
+All visible copy lives in [`src/data/site.ts`](src/data/site.ts). Project images live in `public/work/`.
+
+## Structure
+
+```
+src/data/site.ts          site copy and project data
+src/pages/                Home, NotFound
+src/components/           Layout, ProjectRow
+src/render.tsx            HTML for each route
+src/index.css             styles, including the expanding rows
+scripts/prerender.mjs     writes one HTML file per page
+scripts/site.test.mjs     checks the built pages
+```
+
+## Deploy
+
+The site is static files in `dist/`. It is currently hosted on Vercel.
 
 ## License
 
