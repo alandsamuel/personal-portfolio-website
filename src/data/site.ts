@@ -134,7 +134,7 @@ export const impact: Impact[] = [
     benefit: "An inherited platform became safe to build on",
     company: "Wayfindr",
     change: "I joined a new team of four and the CTO, taking over software with few tests and little documentation. We fixed bugs first, then made unit tests and written documentation part of the work.",
-    proof: "As a team we went from fewer than 50 backend test files to more than 1,500 in about a year. The code is private, so I can explain it in a call but not show it here.",
+    proof: "As a team we went from around 30 backend test files to around 1,800 in about a year. The code is private, so I can explain it in a call but not show it here.",
   },
   {
     benefit: "Clients run more of their logistics in one place",
