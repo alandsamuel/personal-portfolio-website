@@ -40,7 +40,10 @@ const ProjectRow = ({ project }: { project: Project }) => {
           )}
         </div>
         {images.length > 0 && (
-          <div className={`project-images ${images.length > 1 ? "grid-cols-3" : ""}`}>
+          <div
+            className={images.length > 1 ? "project-images project-strip" : "project-images"}
+            {...(images.length > 1 && { role: "group", "aria-label": `${title} screens`, tabIndex: 0 })}
+          >
             {images.map(({ src, alt, width, height }) => (
               <img key={src} src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
             ))}

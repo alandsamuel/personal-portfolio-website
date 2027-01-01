@@ -181,6 +181,23 @@
     gap: clamp(0.5rem, 1.5vw, 1.25rem);
   }
 
+  /* Phone screens side by side are unreadable on a phone, so there they become a swipe strip. */
+  .project-strip {
+    grid: auto / auto-flow 70%;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+  }
+
+  .project-strip img {
+    scroll-snap-align: start;
+  }
+
+  @media (max-width: 859px) {
+    .project-images {
+      margin-left: calc((var(--chevron) + var(--gap)) * -1);
+    }
+  }
+
   .project-images img {
     width: 100%;
     height: auto;
@@ -211,6 +228,10 @@
 
     .project-images {
       grid-column: span 2;
+    }
+
+    .project-strip {
+      grid-auto-columns: 1fr;
     }
 
     .project-text-wide {
