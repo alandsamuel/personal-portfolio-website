@@ -47,7 +47,7 @@ export const projects: Project[] = [
     year: "2026",
     summary: "Control Stremio on a Windows PC from a phone browser: playback, search, episodes and subtitles, plus a d-pad for everything else. One small program on the PC, nothing to install on the phone.",
     tech: ["Go", "WebSocket", "Chrome DevTools Protocol", "Windows"],
-    problem: "With a PC plugged into the TV, the mouse is on the desk and you are on the sofa. Stremio on Windows had no remote I could open on a phone.",
+    problem: "You are in bed watching a movie on a PC across the room, or on the sofa with a media PC under the living room TV. To pause or pick the next episode, you have to get up. Stremio on Windows had no remote I could open on a phone.",
     solution: "No phone app. The PC serves a web page, and a QR code or PIN pairs the phone. Codes work once and expire after five minutes, and any phone can be revoked from the PC.",
     images: [
       { src: "/work/stremio-playing.webp", alt: "Phone page with the title, seek bar, playback buttons and volume", width: 780, height: 1400 },
