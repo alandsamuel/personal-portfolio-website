@@ -1,6 +1,6 @@
 import Layout from "@/components/Layout";
 import ProjectRow from "@/components/ProjectRow";
-import { alsoBuilt, experience, highlights, projects, site, stack } from "@/data/site";
+import { alsoBuilt, experience, highlights, impact, projects, site, stack } from "@/data/site";
 
 const Intro = () => (
   <section className="shell pb-16 pt-12 md:pb-20 md:pt-20">
@@ -16,13 +16,34 @@ const Intro = () => (
   </section>
 );
 
+const ImpactSection = () => (
+  <section id="impact" className="shell pb-20 md:pb-32">
+    <h2 className="mb-8 text-title font-bold md:mb-10">What changed</h2>
+    <ul>
+      {impact.map(({ benefit, company, change, proof, link }) => (
+        <li key={benefit} className="grid gap-x-10 gap-y-4 border-t border-line py-7 md:grid-cols-3">
+          <div>
+            <h3 className="text-lead font-bold">{benefit}</h3>
+            <p className="mt-1 text-ui text-soft">{company}</p>
+          </div>
+          <p>{change}</p>
+          <div>
+            <p className="mb-1 text-ui text-soft">Proof</p>
+            <p>{proof}</p>
+            {link && <a href={link.href} className="link mt-1 inline-block py-1 font-semibold underline">{link.label}</a>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+);
+
 const Work = () => (
   <section id="work" className="shell" aria-labelledby="work-title">
-    <h2 id="work-title" className="sr-only">Work</h2>
+    <h2 id="work-title" className="mb-8 text-title font-bold md:mb-10">Work</h2>
     {projects.map((project) => <ProjectRow key={project.title} project={project} />)}
     <p className="border-t border-line pt-8 text-soft">
-      Also built: {alsoBuilt.title}, {alsoBuilt.text}{" "}
-      <a href={alsoBuilt.href} className="link inline-block py-1 font-semibold text-ink underline">{alsoBuilt.linkLabel}</a>
+      Also built: {alsoBuilt.title}, {alsoBuilt.text}
     </p>
   </section>
 );
@@ -76,6 +97,7 @@ const Tools = () => (
 const Home = () => (
   <Layout>
     <Intro />
+    <ImpactSection />
     <Work />
     <Experience />
     <Tools />

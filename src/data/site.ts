@@ -19,9 +19,9 @@ export const site = {
   url: "https://porto.bukantiwa.my.id",
   title: "Aland Samuel Tiwa, senior fullstack developer in Jakarta",
   description:
-    "Senior fullstack developer in Jakarta, growing into product engineering. Backend services and the apps on top of them, for logistics, business banking and CRM data.",
+    "Senior fullstack developer in Jakarta, growing into product engineering. Software that gives companies faster reports, less manual work and safer control, in logistics, banking and CRM data.",
   headline:
-    "Senior fullstack developer in Jakarta, growing into product engineering. Here is what was broken, and what I did about it.",
+    "Senior fullstack developer in Jakarta, growing into product engineering. Here is what changed for the companies I worked with.",
   email: "aland.samuel.tiwa@gmail.com",
   socials: [
     { label: "GitHub", href: "https://github.com/alandsamuel" },
@@ -37,7 +37,7 @@ export const projects: Project[] = [
     summary: "The software a logistics company runs on, from the order in a shop to the parcel leaving a warehouse.",
     tech: ["TypeScript", "NestJS", "Vue 3", "PostgreSQL", "Docker"],
     problem: "Wayfindr handles freight, customs, warehousing and delivery for brands in many markets. Each shop and each warehouse brings its own system, and none of them were built for each other.",
-    solution: "I work on both halves of Bundle: the backend services that talk to shops and warehouses, and the client and admin apps people use all day. A change usually starts in the database and ends on a screen.",
+    solution: "First we made the inherited code dependable: bug fixes, unit tests and documentation. Then I joined the product team and built features clients use, such as purchase orders, freight bookings, stock reports and alerts for stuck orders. I work on both the backend and the apps.",
     links: [{ label: "Visit Wayfindr", href: "https://wayfindr.io/" }],
     note: "This is company work, so there are no screens or internals here. Happy to talk about how I work on it.",
   },
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     year: "2026",
     summary: "Control Stremio on a Windows PC from a phone browser: playback, search, episodes and subtitles, plus a d-pad for everything else. One small program on the PC, nothing to install on the phone.",
     tech: ["Go", "WebSocket", "Chrome DevTools Protocol", "Windows"],
-    problem: "With a PC plugged into the TV, the mouse is on the desk and you are on the sofa. Stremio on Windows had no remote I could open on a phone.",
+    problem: "You are in bed watching a movie on a PC across the room, or on the sofa with a media PC under the living room TV. To pause or pick the next episode, you have to get up. Stremio on Windows had no remote I could open on a phone.",
     solution: "No phone app. The PC serves a web page, and a QR code or PIN pairs the phone. Codes work once and expire after five minutes, and any phone can be revoked from the PC.",
     images: [
       { src: "/work/stremio-playing.webp", alt: "Phone page with the title, seek bar, playback buttons and volume", width: 780, height: 1400 },
@@ -108,9 +108,65 @@ export const projects: Project[] = [
 ];
 
 export const highlights = [
-  { value: "90%", text: "faster load on Accenture's data quality dashboard" },
+  { value: "90%", text: "faster load on a data quality dashboard at Accenture" },
+  { value: "100+", text: "unmaintained applications my team handed over in one year at Astra" },
   { value: "9", text: "people led on TouchBiz Web, six developers and three QA" },
-  { value: "20+", text: "repositories with full test coverage at SMBC Indonesia" },
+];
+
+export type Impact = {
+  benefit: string;
+  company: string;
+  change: string;
+  /** What backs the claim. Say so when it cannot be checked from outside. */
+  proof: string;
+  link?: { label: string; href: string };
+};
+
+export const impact: Impact[] = [
+  {
+    benefit: "Companies control their own money",
+    company: "SMBC Indonesia",
+    change: "A company decides who may see, prepare and approve a payment in TouchBiz. Idle funds move to a higher yield account over weekends and holidays. I led the team that built both.",
+    proof: "Three years after I left, the store listing still promotes the approval matrix and MaxCash. The Android app has more than 10,000 downloads.",
+    link: { label: "TouchBiz on the App Store", href: "https://apps.apple.com/id/app/touchbiz/id1573533268" },
+  },
+  {
+    benefit: "An inherited platform became safe to build on",
+    company: "Wayfindr",
+    change: "I was one of four people on a new team, plus the CTO, taking over software with few tests and little documentation. We fixed bugs first, then made unit tests and written documentation part of the work.",
+    proof: "As a team we went from around 30 backend test files to around 1,800 in about a year. The code is private, so I can explain it in a call but not show it here.",
+  },
+  {
+    benefit: "Clients run more of their logistics in one place",
+    company: "Wayfindr",
+    change: "On the product team I helped add purchase orders, freight bookings and reports on stock and delivery. An order that stops moving now raises an alert, with a time limit set for each client.",
+    proof: "I designed and built the purchase order and freight modules, from the database to the screens.",
+  },
+  {
+    benefit: "Less copying by hand",
+    company: "Solar panel rental client",
+    change: "Sales and operations used to update device location, status and condition by hand. Now both teams see the same rental data in real time.",
+    proof: "A private client system. The CRM sync project below explains how it works.",
+  },
+  {
+    benefit: "Reports people can act on",
+    company: "Accenture",
+    change: "Executives wait far less for their data quality scorecard. Chatbot conversations became something the business could read in Tableau.",
+    proof: "The dashboard loads 90% faster. It is an internal system, so there is no public link.",
+  },
+  {
+    benefit: "Safer releases",
+    company: "SMBC Indonesia",
+    change: "Automated checks run before a banking release reaches customers, and the weaknesses found in penetration tests were fixed.",
+    proof: "Full test coverage across more than 20 repositories, measured in SonarQube.",
+  },
+  {
+    benefit: "Old software gets an owner again",
+    company: "Astra International",
+    change: "My team took on applications nobody maintained, fixed them and handed them over, so problems had somewhere to go.",
+    proof: "More than 100 handovers in one year as a team, listed on my LinkedIn.",
+    link: { label: "LinkedIn profile", href: "https://www.linkedin.com/in/alandtiwa" },
+  },
 ];
 
 export const experience = [
@@ -118,7 +174,7 @@ export const experience = [
     period: "Dec 2025 to now",
     title: "Senior fullstack developer",
     company: "Wayfindr",
-    text: "NestJS services and Vue 3 apps for Bundle, the company's logistics software.",
+    text: "One of four people on a new team, plus the CTO, that took over Bundle, the company's logistics software. Started with bug fixes, unit tests and documentation, then moved to the product team to build new client features.",
   },
   {
     period: "Dec 2024 to Dec 2025",
@@ -150,6 +206,12 @@ export const experience = [
     company: "SMBC Indonesia, formerly Bank BTPN",
     text: "Three months of full-stack training with TDD and pair programming, then nine months on live projects.",
   },
+  {
+    period: "Mar 2018 to Mar 2020",
+    title: "Developer",
+    company: "Astra International, Jakarta",
+    text: "Worked in a team that took on applications nobody maintained: found the faults, fixed them and prepared them for handover.",
+  },
 ];
 
 export const stack = [
@@ -163,6 +225,4 @@ export const stack = [
 export const alsoBuilt = {
   title: "Jaztip",
   text: "social commerce through the chat app you already use. I built the web and mobile interfaces.",
-  href: "https://apps.apple.com/id/app/jaztip-jasa-titip/id1445353917",
-  linkLabel: "Jaztip on the App Store",
 };

@@ -11,7 +11,7 @@
 Each project is a problem and what was done about it. No metaphor and no decoration: the owner rejected an earlier version built around hanging cables.
 
 - The closed row answers "what was wrong, what did you do". The open row shows the proof: UI where it exists, a short summary, and links.
-- Three numbers from real work come first.
+- Three numbers from real work come first, then what changed for each company. Every claim carries its proof, and says so when it cannot be checked from outside.
 
 ## System
 
