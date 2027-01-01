@@ -37,7 +37,7 @@ export const projects: Project[] = [
     summary: "The software a logistics company runs on, from the order in a shop to the parcel leaving a warehouse.",
     tech: ["TypeScript", "NestJS", "Vue 3", "PostgreSQL", "Docker"],
     problem: "Wayfindr handles freight, customs, warehousing and delivery for brands in many markets. Each shop and each warehouse brings its own system, and none of them were built for each other.",
-    solution: "I work on both halves of Bundle: the backend services that talk to shops and warehouses, and the client and admin apps people use all day. A change usually starts in the database and ends on a screen.",
+    solution: "First we made the inherited code dependable: bug fixes, unit tests and documentation. Then I joined the product team and built features clients use, such as purchase orders, freight bookings, stock reports and alerts for stuck orders. I work on both the backend and the apps.",
     links: [{ label: "Visit Wayfindr", href: "https://wayfindr.io/" }],
     note: "This is company work, so there are no screens or internals here. Happy to talk about how I work on it.",
   },
@@ -131,10 +131,16 @@ export const impact: Impact[] = [
     link: { label: "TouchBiz on the App Store", href: "https://apps.apple.com/id/app/touchbiz/id1573533268" },
   },
   {
-    benefit: "Stuck orders get noticed",
+    benefit: "An inherited platform became safe to build on",
     company: "Wayfindr",
-    change: "An order that stops moving raises an alert, with a time limit set for each client. When a cancellation fails to reach Shopify, the order's history shows it.",
-    proof: "In the product today. It is company work, so I can explain it in a call but not show it here.",
+    change: "I joined a new team of four and the CTO, taking over software with few tests and little documentation. We fixed bugs first, then made unit tests and written documentation part of the work.",
+    proof: "The team moved from repairing the platform to shipping new features on it. The code is private, so I can explain it in a call but not show it here.",
+  },
+  {
+    benefit: "Clients run more of their logistics in one place",
+    company: "Wayfindr",
+    change: "On the product team I helped add purchase orders, freight bookings and reports on stock and delivery. An order that stops moving now raises an alert, with a time limit set for each client.",
+    proof: "I designed and built the purchase order and freight modules, from the database to the screens.",
   },
   {
     benefit: "Less copying by hand",
@@ -168,7 +174,7 @@ export const experience = [
     period: "Dec 2025 to now",
     title: "Senior fullstack developer",
     company: "Wayfindr",
-    text: "NestJS services and Vue 3 apps for Bundle, the company's logistics software.",
+    text: "Joined a new team of four and the CTO to take over Bundle, the company's logistics software. Started with bug fixes, unit tests and documentation, then moved to the product team to build new client features.",
   },
   {
     period: "Dec 2024 to Dec 2025",
