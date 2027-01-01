@@ -27,7 +27,7 @@ const Layout = ({ children }: { children: ReactNode }) => (
 
     <footer id="contact" className="shell pb-8 pt-20 md:pt-32">
       <h2 className="text-title font-bold">Got something that needs fixing?</h2>
-      <a href={`mailto:${site.email}`} className="link mt-5 inline-block break-all text-lead font-semibold underline">{site.email}</a>
+      <a href={`mailto:${site.email}`} className="button mt-6 break-all text-lead">{site.email}</a>
       <div className="mt-20 flex flex-wrap items-center justify-between gap-x-8 gap-y-2 text-ui text-soft md:mt-28">
         <p>Jakarta, Indonesia</p>
         <ul className="flex gap-6">
