@@ -85,7 +85,7 @@ export const projects: Project[] = [
     title: "CRM sync",
     client: "Client project",
     year: "2024",
-    summary: "Two CRMs that stay equal, so sales and operations see the same solar panel rentals in real time. It runs on Azure Function Apps with monitoring.",
+    summary: "Two CRMs that stay equal, so sales and operations see the same solar panel rentals in real time. Asset tracking became more accurate. It runs on Azure Function Apps with monitoring.",
     tech: ["TypeScript", "Azure Functions", "Azure SQL", "Monday GraphQL API", "Application Insights"],
     problem: "Sales and operations needed the same rental data. Device location, usage status and condition were updated by hand.",
     solution: "Sync in both directions. Webhooks carry changes as they happen, and scheduled functions track changes on both sides.",
