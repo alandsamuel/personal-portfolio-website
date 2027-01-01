@@ -19,9 +19,9 @@ export const site = {
   url: "https://porto.bukantiwa.my.id",
   title: "Aland Samuel Tiwa, senior fullstack developer in Jakarta",
   description:
-    "Senior fullstack developer in Jakarta, growing into product engineering. Backend services and the apps on top of them, for logistics, business banking and CRM data.",
+    "Senior fullstack developer in Jakarta, growing into product engineering. Software that gives companies faster reports, less manual work and safer control, in logistics, banking and CRM data.",
   headline:
-    "Senior fullstack developer in Jakarta, growing into product engineering. Here is what was broken, and what I did about it.",
+    "Senior fullstack developer in Jakarta, growing into product engineering. Here is what changed for the companies I worked with.",
   email: "aland.samuel.tiwa@gmail.com",
   socials: [
     { label: "GitHub", href: "https://github.com/alandsamuel" },
@@ -108,9 +108,59 @@ export const projects: Project[] = [
 ];
 
 export const highlights = [
-  { value: "90%", text: "faster load on Accenture's data quality dashboard" },
+  { value: "90%", text: "faster load on a data quality dashboard at Accenture" },
+  { value: "100+", text: "unmaintained applications handed over in one year at Astra" },
   { value: "9", text: "people led on TouchBiz Web, six developers and three QA" },
-  { value: "20+", text: "repositories with full test coverage at SMBC Indonesia" },
+];
+
+export type Impact = {
+  benefit: string;
+  company: string;
+  change: string;
+  /** What backs the claim. Say so when it cannot be checked from outside. */
+  proof: string;
+  link?: { label: string; href: string };
+};
+
+export const impact: Impact[] = [
+  {
+    benefit: "Companies control their own money",
+    company: "SMBC Indonesia",
+    change: "A company decides who may see, prepare and approve a payment in TouchBiz. Idle funds move to a higher yield account over weekends and holidays. I led the team that built both.",
+    proof: "Three years after I left, the store listing still promotes the approval matrix and MaxCash. The Android app has more than 10,000 downloads.",
+    link: { label: "TouchBiz on the App Store", href: "https://apps.apple.com/id/app/touchbiz/id1573533268" },
+  },
+  {
+    benefit: "Stuck orders get noticed",
+    company: "Wayfindr",
+    change: "An order that stops moving raises an alert, with a time limit set for each client. When a cancellation fails to reach Shopify, the order's history shows it.",
+    proof: "In the product today. It is company work, so I can explain it in a call but not show it here.",
+  },
+  {
+    benefit: "Less copying by hand",
+    company: "Solar panel rental client",
+    change: "Sales and operations used to update device location, status and condition by hand. Now both teams see the same rental data in real time.",
+    proof: "A private client system. The CRM sync project below explains how it works.",
+  },
+  {
+    benefit: "Reports people can act on",
+    company: "Accenture",
+    change: "Executives wait far less for their data quality scorecard. Chatbot conversations became something the business could read in Tableau.",
+    proof: "The dashboard loads 90% faster. It is an internal system, so there is no public link.",
+  },
+  {
+    benefit: "Safer releases",
+    company: "SMBC Indonesia",
+    change: "Automated checks run before a banking release reaches customers, and the weaknesses found in penetration tests were fixed.",
+    proof: "Full test coverage across more than 20 repositories, measured in SonarQube.",
+  },
+  {
+    benefit: "Old software gets an owner again",
+    company: "Astra International",
+    change: "Applications nobody maintained were investigated, fixed and handed over, so problems had somewhere to go.",
+    proof: "More than 100 handovers in one year, listed on my LinkedIn.",
+    link: { label: "LinkedIn profile", href: "https://www.linkedin.com/in/alandtiwa" },
+  },
 ];
 
 export const experience = [
@@ -150,6 +200,12 @@ export const experience = [
     company: "SMBC Indonesia, formerly Bank BTPN",
     text: "Three months of full-stack training with TDD and pair programming, then nine months on live projects.",
   },
+  {
+    period: "Mar 2018 to Mar 2020",
+    title: "Developer",
+    company: "Astra International, Jakarta",
+    text: "Took on applications nobody maintained: found the faults, fixed them and prepared each one for handover.",
+  },
 ];
 
 export const stack = [
@@ -163,6 +219,4 @@ export const stack = [
 export const alsoBuilt = {
   title: "Jaztip",
   text: "social commerce through the chat app you already use. I built the web and mobile interfaces.",
-  href: "https://apps.apple.com/id/app/jaztip-jasa-titip/id1445353917",
-  linkLabel: "Jaztip on the App Store",
 };

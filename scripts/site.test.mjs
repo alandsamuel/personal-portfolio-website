@@ -27,6 +27,13 @@ test("every project is a closed row with a heading, and a panel", () => {
   }
 });
 
+test("every impact claim comes with its proof", () => {
+  const section = home.match(/<section id="impact"[\s\S]*?<\/section>/)[0];
+  const claims = count(section, /<h3[ >]/g);
+  assert.ok(claims > 0);
+  assert.equal(count(section, />Proof<\/p><p>[^<]+<\/p>/g), claims);
+});
+
 test("roles at the same company share one heading", () => {
   const experience = home.slice(home.indexOf('id="experience"'));
   assert.equal(count(experience, /<h3[^>]*>SMBC Indonesia/g), 1);
