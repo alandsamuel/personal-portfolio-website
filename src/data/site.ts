@@ -1,6 +1,4 @@
 // All visible content lives here.
-// Assumptions to confirm:
-// - Wayfindr: the start month (taken from the first commit, December 2025).
 
 export type Project = {
   title: string;
