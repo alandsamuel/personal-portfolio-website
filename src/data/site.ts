@@ -133,7 +133,7 @@ export const impact: Impact[] = [
   {
     benefit: "An inherited platform became safe to build on",
     company: "Wayfindr",
-    change: "I joined a new team of four and the CTO, taking over software with few tests and little documentation. We fixed bugs first, then made unit tests and written documentation part of the work.",
+    change: "I was one of four people on a new team, plus the CTO, taking over software with few tests and little documentation. We fixed bugs first, then made unit tests and written documentation part of the work.",
     proof: "As a team we went from around 30 backend test files to around 1,800 in about a year. The code is private, so I can explain it in a call but not show it here.",
   },
   {
@@ -174,7 +174,7 @@ export const experience = [
     period: "Dec 2025 to now",
     title: "Senior fullstack developer",
     company: "Wayfindr",
-    text: "Joined a new team of four and the CTO to take over Bundle, the company's logistics software. Started with bug fixes, unit tests and documentation, then moved to the product team to build new client features.",
+    text: "One of four people on a new team, plus the CTO, that took over Bundle, the company's logistics software. Started with bug fixes, unit tests and documentation, then moved to the product team to build new client features.",
   },
   {
     period: "Dec 2024 to Dec 2025",
